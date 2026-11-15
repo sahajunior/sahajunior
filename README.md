@@ -1,42 +1,141 @@
-<h1 align="center">Hi 👋, I'm Saha Junior Samay</h1>
-<h3 align="center">A passionate full stack web & mobile application developer from Bangladesh</h3>
+<h1 align="center">Saha Junior Samay</h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sahajunior&label=Profile%20views&color=0e75b6&style=flat" alt="sahajunior" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sahajunior" alt="sahajunior" /></a> </p>
-
-<p align="left"> <a href="https://twitter.com/_saha_junior_" target="blank"><img src="https://img.shields.io/twitter/follow/_saha_junior_?logo=twitter&style=for-the-badge" alt="_saha_junior_" /></a> </p>
-
-- 🔭 I’m currently working on [JavaScript Pro: Mastering Advanced Concepts and Techniques](https://github.com/sahajunior/JavaScriptPro)
-
-- 🌱 I’m currently learning **Advanced JavaScript**
-
-- 👯 I’m looking to collaborate on **LLMs**
-
-- 🤝 I’m looking for help with **LLMs**
-
-- 👨‍💻 All of my projects are available at [https://github.com/sahajunior/](https://github.com/sahajunior/)
-
-- 💬 Ask me about **Data Structures and Algorithms**
-
-- 📫 How to reach me **sahajunior@outlook.com**
-
-- ⚡ Fun fact **404 Not Found**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://codepen.io/sahajunior" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="sahajunior" height="30" width="40" /></a>
-<a href="https://twitter.com/_saha_junior_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="_saha_junior_" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/sahajunior" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sahajunior" height="30" width="40" /></a>
-<a href="https://fb.com/sahajuni0r" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="sahajuni0r" height="30" width="40" /></a>
-<a href="https://instagram.com/_saha_junior_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="_saha_junior_" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=6366F1&background=0D111700&center=true&vCenter=true&width=640&lines=%24+whoami+%E2%86%92+Full+Stack+Founding+Engineer;React+%C2%B7+Node.js+%C2%B7+PostgreSQL;Real-time+systems+%26+async+workflows;AI-assisted+engineering+%7C+Bangladesh" alt="Typing SVG" />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-original.svg" alt="django" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://materializecss.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/prplx/svg-logos/5585531d45d294869c4eaab4d7cf2e9c167710a9/svg/materialize.svg" alt="materialize" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://sahajunior.dev"><img src="https://img.shields.io/badge/Portfolio-sahajunior.dev-18181b?style=for-the-badge&logo=googlechrome&logoColor=6366f1" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/sahajunior"><img src="https://img.shields.io/badge/LinkedIn-18181b?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/_saha_junior_"><img src="https://img.shields.io/badge/X-18181b?style=for-the-badge&logo=x&logoColor=FFFFFF" alt="X" /></a>
+  <a href="mailto:sahajunior@outlook.com"><img src="https://img.shields.io/badge/Email-18181b?style=for-the-badge&logo=microsoftoutlook&logoColor=0078D4" alt="Email" /></a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sahajunior&show_icons=true&locale=en&layout=compact" alt="sahajunior" /></p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sahajunior&style=flat-square&color=6366f1&label=PROFILE+VIEWS" alt="Profile views" />
+  <a href="https://github.com/sahajunior?tab=followers"><img src="https://img.shields.io/github/followers/sahajunior?style=flat-square&color=6366f1&label=FOLLOWERS" alt="Followers" /></a>
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sahajunior&show_icons=true&locale=en" alt="sahajunior" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sahajunior&" alt="sahajunior" /></p>
+## `$ whoami`
+
+Full Stack Founding Engineer with 4+ years of experience shipping production web and mobile apps. I work across the stack: React interfaces, Node.js/Python services, PostgreSQL schemas and API integrations.
+
+- 💼 **Now:** Founding engineer building a React SPA, queue-driven background jobs and real-time features over WebSockets
+- 📈 **Before:** 30+ REST/tRPC APIs serving 20,000+ daily requests, and AI features built on the OpenAI API and Vercel AI SDK
+- 🧠 **Interests:** event-driven architecture, system design, LLM integrations
+- 🤖 **Workflow:** Claude, Codex and Copilot for coding, debugging and architecture planning
+- 🌍 **Location:** Bangladesh, working remotely
+- 📫 **Reach me:** [sahajunior@outlook.com](mailto:sahajunior@outlook.com)
+
+---
+
+## `$ current_focus`
+
+- **Frontend:** responsive SPAs with React and TypeScript
+- **Backend:** scalable services with Node.js and Python
+- **Async workflows:** background jobs and message queues
+- **Real-time:** WebSockets and event-driven delivery
+- **Data:** PostgreSQL schema design, query optimization, data integrity
+- **APIs:** secure, low-latency REST and tRPC
+
+---
+
+## `$ tech_stack`
+
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-18181b?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-18181b?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![Python](https://img.shields.io/badge/Python-18181b?style=for-the-badge&logo=python&logoColor=3776AB)
+
+**Frontend & Mobile**
+
+![React](https://img.shields.io/badge/React-18181b?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-18181b?style=for-the-badge&logo=next.js&logoColor=FFFFFF)
+![React Native](https://img.shields.io/badge/React_Native-18181b?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-18181b?style=for-the-badge&logo=expo&logoColor=FFFFFF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-18181b?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
+
+**Backend & APIs**
+
+![Node.js](https://img.shields.io/badge/Node.js-18181b?style=for-the-badge&logo=node.js&logoColor=5FA04E)
+![Express](https://img.shields.io/badge/Express-18181b?style=for-the-badge&logo=express&logoColor=FFFFFF)
+![Hono](https://img.shields.io/badge/Hono-18181b?style=for-the-badge&logo=hono&logoColor=E36002)
+![tRPC](https://img.shields.io/badge/tRPC-18181b?style=for-the-badge&logo=trpc&logoColor=398CCB)
+
+**Databases & Messaging**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181b?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![MongoDB](https://img.shields.io/badge/MongoDB-18181b?style=for-the-badge&logo=mongodb&logoColor=47A248)
+![Redis](https://img.shields.io/badge/Redis-18181b?style=for-the-badge&logo=redis&logoColor=FF4438)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-18181b?style=for-the-badge&logo=rabbitmq&logoColor=FF6600)
+
+**Cloud & DevOps**
+
+![AWS](https://img.shields.io/badge/AWS-18181b?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
+![Docker](https://img.shields.io/badge/Docker-18181b?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-18181b?style=for-the-badge&logo=kubernetes&logoColor=326CE5)
+![Vercel](https://img.shields.io/badge/Vercel-18181b?style=for-the-badge&logo=vercel&logoColor=FFFFFF)
+![Git](https://img.shields.io/badge/Git-18181b?style=for-the-badge&logo=git&logoColor=F05032)
+![Linux](https://img.shields.io/badge/Linux-18181b?style=for-the-badge&logo=linux&logoColor=FCC624)
+
+**AI Engineering**
+
+![OpenAI](https://img.shields.io/badge/OpenAI_API-18181b?style=for-the-badge&logo=openai&logoColor=FFFFFF)
+![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-18181b?style=for-the-badge&logo=vercel&logoColor=FFFFFF)
+![Claude](https://img.shields.io/badge/Claude-18181b?style=for-the-badge&logo=anthropic&logoColor=D97757)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-18181b?style=for-the-badge&logo=githubcopilot&logoColor=FFFFFF)
+
+---
+
+## `$ featured_work`
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/sahajunior/IntelliStack">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=sahajunior&repo=IntelliStack&theme=dark&bg_color=0d1117&title_color=6366f1&icon_color=6366f1&text_color=c9d1d9&hide_border=true" alt="IntelliStack" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/sahajunior/doclytics">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=sahajunior&repo=doclytics&theme=dark&bg_color=0d1117&title_color=6366f1&icon_color=6366f1&text_color=c9d1d9&hide_border=true" alt="doclytics" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/sahajunior/TinyTreasures">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=sahajunior&repo=TinyTreasures&theme=dark&bg_color=0d1117&title_color=6366f1&icon_color=6366f1&text_color=c9d1d9&hide_border=true" alt="TinyTreasures" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/sahajunior/sahajunior.dev">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=sahajunior&repo=sahajunior.dev&theme=dark&bg_color=0d1117&title_color=6366f1&icon_color=6366f1&text_color=c9d1d9&hide_border=true" alt="sahajunior.dev" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+More at [github.com/sahajunior](https://github.com/sahajunior?tab=repositories).
+
+---
+
+## `$ github_stats`
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sahajunior&show_icons=true&hide_border=true&bg_color=0d1117&title_color=6366f1&icon_color=6366f1&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahajunior&layout=compact&hide_border=true&bg_color=0d1117&title_color=6366f1&text_color=c9d1d9" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=sahajunior&hide_border=true&background=0D1117&ring=6366f1&fire=6366f1&currStreakLabel=6366f1&sideLabels=c9d1d9&dates=888888" alt="GitHub streak" />
+</p>
+
+---
+
+<p align="center"><sub>Fun fact: 404 Not Found</sub></p>
