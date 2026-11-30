@@ -22,7 +22,7 @@
 
 ## `$ whoami`
 
-Full Stack Founding Engineer with 4+ years of experience shipping production web and mobile apps. I work across the stack: React interfaces, Node.js/Python services, PostgreSQL schemas and API integrations.
+Full Stack Engineer with 4+ years of experience shipping production web and mobile apps. I work across the stack: React interfaces, Node.js/Python services, PostgreSQL schemas and API integrations.
 
 - 💼 **Now:** Founding engineer building a React SPA, queue-driven background jobs and real-time features over WebSockets
 - 📈 **Before:** 30+ REST/tRPC APIs serving 20,000+ daily requests, and AI features built on the OpenAI API and Vercel AI SDK
